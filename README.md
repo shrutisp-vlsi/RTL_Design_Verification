@@ -1,2 +1,21 @@
-# RTL_Design_Verification
-Entry level RTL Projects- FIFO,UART,UVM Verification
+# RTL Design & Verification
+
+Entry-level RTL projects using Verilog / SystemVerilog.
+
+## Projects
+
+### 01 - FIFO (First-In First-Out)
+- 16 Depth, 8-bit Data
+- Features: Full / Empty flags, Synchronous Read/Write
+- Files: `fifo.v` (Design), `tb_fifo.v` (Testbench)
+- Tool: EDA Playground
+- Status: Verified - All Tests Passed
+
+## Tools Used
+- Verilog
+- EDA Playground
+- GitHub
+
+## Next
+- 02 - UART
+- 03 - UVM Verification
