@@ -17,5 +17,7 @@ Entry-level RTL projects using Verilog / SystemVerilog.
 - GitHub
 
 ## Next
-- 02 - UART
-- 03 - UVM Verification
+- 02 - UART Transmitter
+- 8-bit Data, 1 Start, 1 Stop bit
+- Files: uart_tx.v, tb_uart_tx.v
+- Status: Verified
