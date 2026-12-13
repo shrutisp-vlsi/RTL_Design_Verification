@@ -21,3 +21,5 @@ Entry-level RTL projects using Verilog / SystemVerilog.
 - 8-bit Data, 1 Start, 1 Stop bit
 - Files: uart_tx.v, tb_uart_tx.v
 - Status: Verified
+
+- 03 - SPI Master - Verified
